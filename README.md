@@ -38,3 +38,9 @@ Preferences, bookmarks and quiz progress stay in local browser storage. Allo is 
 Build: `python tools/vi.py` after installing `tools/requirements.txt`. Run `python tools/check.py`, `python tools/check-vi.py`, and `node tools/test-exam.cjs`.
 
 Vietnamese is the default reading mode. Core and applied readings, six cases, six independent labs and 14 source reading syntheses are available in Vietnamese; English originals and extended readings remain available. These community syntheses are not complete source translations. The 42 original questions and 60 Foundation community questions include Vietnamese question/option renderings and explanations. Other community sets keep English wording and contextual glossary support, with no language support during timed mock attempts. No new translation network service or account is required. Local preferences and exam attempts are preserved.
+
+## Study navigation revision 4
+
+Build with `python tools/study.py` after installing `tools/requirements.txt`. Run `python tools/check.py`, `python tools/check-vi.py`, `python tools/check-study.py`, `node tools/test-exam.cjs` and `node tools/test-study.cjs`.
+
+The original 105 URLs remain stable. The home page follows a 30-objective / 60-step route; all learning pages have paired theory/application links, previous/next, a domain breadcrumb, and a compact mobile navigation bar. Domain maps show both steps and explicit local completion. "Complete and continue" records the current step, while ordinary navigation does not. The home "Học tiếp" action finds the first unfinished step. Existing reading preferences, bookmarks, quiz attempts and timed exam data are unchanged. Progress is device-local, not a mastery score or account sync.
