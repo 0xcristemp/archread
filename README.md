@@ -32,3 +32,9 @@ Pinned community Markdown is in content/community. Saqif's seven volumes are CC 
 Cevo Australia and dnacenta are sources for the original Archread explanations, not republished collections. No clear reuse license was identified. aderegil is CC BY-NC-ND 4.0: linked only, not adapted; Archread's six fixture-based exercises are original. No real or recalled exam items are used; upstream question provenance is declared by its author. The guide and product names are trademarks of their respective owners. No affiliation, endorsement or exam result guarantee.
 
 Preferences, bookmarks and quiz progress stay in local browser storage. Allo is configured via a public pinned CDN with system font fallback. Offline caching requires HTTPS or localhost. No telemetry or external account required.
+
+## Vietnamese Reader Edition
+
+Build: `python tools/vi.py` after installing `tools/requirements.txt`. Run `python tools/check.py`, `python tools/check-vi.py`, and `node tools/test-exam.cjs`.
+
+Vietnamese is the default reading mode. Core and applied readings, six cases, six independent labs and 14 source reading syntheses are available in Vietnamese; English originals and extended readings remain available. These community syntheses are not complete source translations. The 42 original questions and 60 Foundation community questions include Vietnamese question/option renderings and explanations. Other community sets keep English wording and contextual glossary support, with no language support during timed mock attempts. No new translation network service or account is required. Local preferences and exam attempts are preserved.
