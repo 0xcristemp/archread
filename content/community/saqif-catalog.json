@@ -1,0 +1,65 @@
+[
+  {
+    "id": "saqif-1",
+    "title": "Orientation & mental models",
+    "repo": "saqif-i/ccar-f-study-guide",
+    "ref": "3a834749c4d18054202e71d84730359ae98ae059",
+    "path": "volumes/01-orientation-and-mental-models.md",
+    "author": "Saqif (saqif-i)",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "saqif-2",
+    "title": "The agentic loop",
+    "repo": "saqif-i/ccar-f-study-guide",
+    "ref": "3a834749c4d18054202e71d84730359ae98ae059",
+    "path": "volumes/02-the-agentic-loop.md",
+    "author": "Saqif (saqif-i)",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "saqif-3",
+    "title": "Multi-agent orchestration",
+    "repo": "saqif-i/ccar-f-study-guide",
+    "ref": "3a834749c4d18054202e71d84730359ae98ae059",
+    "path": "volumes/03-multi-agent-orchestration.md",
+    "author": "Saqif (saqif-i)",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "saqif-4",
+    "title": "Claude Code configuration",
+    "repo": "saqif-i/ccar-f-study-guide",
+    "ref": "3a834749c4d18054202e71d84730359ae98ae059",
+    "path": "volumes/04-claude-code-configuration.md",
+    "author": "Saqif (saqif-i)",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "saqif-5",
+    "title": "Prompt engineering & structured output",
+    "repo": "saqif-i/ccar-f-study-guide",
+    "ref": "3a834749c4d18054202e71d84730359ae98ae059",
+    "path": "volumes/05-prompt-engineering-and-structured-output.md",
+    "author": "Saqif (saqif-i)",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "saqif-6",
+    "title": "Tool design & MCP",
+    "repo": "saqif-i/ccar-f-study-guide",
+    "ref": "3a834749c4d18054202e71d84730359ae98ae059",
+    "path": "volumes/06-tool-design-and-mcp.md",
+    "author": "Saqif (saqif-i)",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "saqif-7",
+    "title": "Context management & reliability",
+    "repo": "saqif-i/ccar-f-study-guide",
+    "ref": "3a834749c4d18054202e71d84730359ae98ae059",
+    "path": "volumes/07-context-management-and-reliability.md",
+    "author": "Saqif (saqif-i)",
+    "license": "CC BY 4.0"
+  }
+]

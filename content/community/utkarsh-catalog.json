@@ -1,0 +1,65 @@
+[
+  {
+    "id": "utkarsh-1",
+    "title": "Agentic architecture",
+    "repo": "utkarsh1agarwal/claude-architect-exam-guide",
+    "ref": "2849ab6ee49e9295ac460cbc8327bc3a890ab75a",
+    "path": "study-guide/domain-1-agentic-architecture.md",
+    "author": "Utkarsh Agarwal & contributors",
+    "license": "MIT"
+  },
+  {
+    "id": "utkarsh-2",
+    "title": "Tool design & MCP",
+    "repo": "utkarsh1agarwal/claude-architect-exam-guide",
+    "ref": "2849ab6ee49e9295ac460cbc8327bc3a890ab75a",
+    "path": "study-guide/domain-2-tool-design-mcp.md",
+    "author": "Utkarsh Agarwal & contributors",
+    "license": "MIT"
+  },
+  {
+    "id": "utkarsh-3",
+    "title": "Claude Code workflows",
+    "repo": "utkarsh1agarwal/claude-architect-exam-guide",
+    "ref": "2849ab6ee49e9295ac460cbc8327bc3a890ab75a",
+    "path": "study-guide/domain-3-claude-code-workflows.md",
+    "author": "Utkarsh Agarwal & contributors",
+    "license": "MIT"
+  },
+  {
+    "id": "utkarsh-4",
+    "title": "Prompt engineering",
+    "repo": "utkarsh1agarwal/claude-architect-exam-guide",
+    "ref": "2849ab6ee49e9295ac460cbc8327bc3a890ab75a",
+    "path": "study-guide/domain-4-prompt-engineering.md",
+    "author": "Utkarsh Agarwal & contributors",
+    "license": "MIT"
+  },
+  {
+    "id": "utkarsh-5",
+    "title": "Context & reliability",
+    "repo": "utkarsh1agarwal/claude-architect-exam-guide",
+    "ref": "2849ab6ee49e9295ac460cbc8327bc3a890ab75a",
+    "path": "study-guide/domain-5-context-reliability.md",
+    "author": "Utkarsh Agarwal & contributors",
+    "license": "MIT"
+  },
+  {
+    "id": "utkarsh-6",
+    "title": "Cheat sheet",
+    "repo": "utkarsh1agarwal/claude-architect-exam-guide",
+    "ref": "2849ab6ee49e9295ac460cbc8327bc3a890ab75a",
+    "path": "study-guide/cheat-sheet.md",
+    "author": "Utkarsh Agarwal & contributors",
+    "license": "MIT"
+  },
+  {
+    "id": "utkarsh-7",
+    "title": "Study plan",
+    "repo": "utkarsh1agarwal/claude-architect-exam-guide",
+    "ref": "2849ab6ee49e9295ac460cbc8327bc3a890ab75a",
+    "path": "study-guide/study-plan.md",
+    "author": "Utkarsh Agarwal & contributors",
+    "license": "MIT"
+  }
+]
