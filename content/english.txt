@@ -1,0 +1,35 @@
+most appropriate / best addresses|phù hợp nhất / giải quyết tốt nhất|Which approach best addresses the stated requirements?|Compare the options against all stated requirements, not personal preferences.
+most reliably|đáng tin cậy nhất|Which change most reliably prevents an unauthorized action?|Look for application-side control when reliability concerns a mandatory invariant.
+rather than / instead of|thay vì|Return an explicit error rather than an empty array.|The clause identifies a contrast or rejected alternative.
+unless|trừ khi|The refund must not execute unless identity has been verified.|Find the necessary precondition. Do not misread the negative.
+until|cho đến khi|Continue the loop until an appropriate stopping condition is reached.|Identify the termination condition.
+without compromising|mà không làm suy giảm|Reduce latency without compromising evidence quality.|Two requirements must be satisfied together.
+despite / although|mặc dù|Despite detailed instructions, the agent still calls the wrong tool.|The attempted solution has failed; focus on the underlying cause.
+only if / provided that|chỉ khi / với điều kiện|Automatically approve only if the verified policy conditions hold.|A condition is necessary; a confident response is not enough.
+in the event of|trong trường hợp|In the event of an unrecoverable failure, preserve partial results.|Read the failure path as part of the requirement.
+least disruptive|ít gây xáo trộn nhất|Which change is least disruptive to the existing workflow?|Prefer a targeted fix that preserves valid functionality.
+at the expense of|đánh đổi bằng việc mất đi|Lower cost at the expense of latency.|Identify the trade-off that must be acceptable.
+intermittent / transient|không liên tục / tạm thời|The service experiences intermittent timeouts.|A bounded retry may be reasonable for a recoverable error.
+permanent / unrecoverable|vĩnh viễn / không thể phục hồi|The service returns a permanent authorization failure.|Retry alone will not change missing permission.
+respectively|tương ứng theo thứ tự|The two tools return records and summaries, respectively.|Map each item to its matching value in order.
+whereas / unlike|trong khi / không giống|Glob searches paths, whereas Grep searches contents.|Find the meaningful difference between designs.
+insufficient evidence|bằng chứng không đủ|There is insufficient evidence to reconcile the two claims.|Surface uncertainty rather than inventing information.
+conflicting evidence|bằng chứng mâu thuẫn|The invoice contains conflicting totals.|Preserve both values and inspect whether the source is genuinely inconsistent.
+prerequisite|điều kiện tiên quyết|Verification is a prerequisite for refunds.|An action cannot proceed before this condition is met.
+bounded|có giới hạn|Retry transient errors with a bounded budget.|Avoid infinite or unconditional retries.
+concurrently|đồng thời|Independent requests can run concurrently.|Check dependency relationships before parallelizing.
+downstream / upstream|công đoạn sau / trước|The downstream service validates upstream extraction results.|Trace data direction and interface responsibility.
+explicitly|một cách rõ ràng|Pass the relevant evidence explicitly to the subagent.|Do not assume a context or constraint is inherited.
+retain / discard|giữ lại / loại bỏ|Retain successful batch results and resubmit failures only.|Distinguish valid partial work from a failed item.
+solely / merely|chỉ duy nhất / chỉ đơn thuần|Do not rely solely on the model's confidence.|The stated mechanism may be insufficient on its own.
+mandatory / optional|bắt buộc / tùy chọn|The policy imposes a mandatory identity check.|Separate a hard requirement from a preference.
+ambiguous / disambiguate|mơ hồ / làm rõ|Disambiguate multiple matching accounts before acting.|Clarify a relevant identifier rather than guessing.
+representative / held-out|đại diện / dành riêng để đánh giá|Evaluate the revised prompt on held-out representative cases.|Use data not seen in demonstrations to estimate generalization.
+mitigate|giảm thiểu|Mitigate false positives without disabling genuine security checks.|Reduce the failure mode while preserving desired capabilities.
+scope / narrow|phạm vi / thu hẹp|Narrow tool access to the specialist's responsibilities.|Select only the relevant capability or context.
+latency-tolerant|chấp nhận độ trễ|The archival extraction workload is latency-tolerant.|Batch may suit delay-tolerant independent requests.
+observable / verifiable|quan sát / kiểm chứng được|Provide observable acceptance criteria for the proposed fix.|Turn a vague requirement into something testable.
+root cause|nguyên nhân gốc|Identify the root cause of repeated tool misrouting.|Fix the cause rather than the visible symptom.
+side effect|tác dụng phụ|The endpoint has a financial side effect.|Authorize and reconcile actions that change external state.
+coverage gap|khoảng trống bao phủ|A missing research source creates a coverage gap.|A missing source is not evidence of absence.
+trade-off|sự đánh đổi|Evaluate the trade-off between context isolation and handoff cost.|No single design is always optimal.
