@@ -1,53 +1,34 @@
 # Archread — The Architecture of Claude
 
-Independent English-first / Vietnamese-assisted CCAR-F reading handbook. Edition 01, 5 December 2026.
+Full reading & practice edition · December 2026. Independent CCAR-F study resource, English first with Vietnamese support.
 
-## Read or deploy
+**[Read Archread](https://0xcristemp.github.io/archread/)**
 
-The `site/` directory contains the complete static site (no Node, framework, build service, database, API key, or login required). Use this folder as the publishing root. The reading edition uses Allo (public versioned CDN, system fallback) and the approved warm-paper editorial design.
+## Build and publish
 
-### Cloudflare Pages (fastest)
-
-1. Open https://dash.cloudflare.com/ and choose Workers & Pages > Create application > Get started > Drag and drop your files (the exact label may vary).
-2. Choose project name `archread` (or an available variant). Upload the separate `archread-site.zip`, whose root contains `index.html`.
-3. Deploy. Cloudflare assigns a `*.pages.dev` URL according to project-name availability. No custom domain purchase is required. The candidate `archread.pages.dev` is not reserved or verified.
-4. On a phone, open the assigned HTTPS URL. In Aa choose Save book offline while connected; when the status confirms, the pages are cached locally. The optional Allo font may fall back offline. Use your browser's Add to Home Screen if desired.
-
-For Git integration instead of direct upload, create a separate GitHub repository, upload this project's contents, then connect Cloudflare Pages to it. Framework preset None; no build command; output directory `site`. Direct Upload and Git integration are different project modes; choose the one you want initially.
-
-### GitHub Pages
-
-1. Create a dedicated repository (suggested name `archread`): https://github.com/new
-2. Upload **the contents of `site/`** at the root of a `main` branch, including `.nojekyll`.
-3. Settings > Pages > Deploy from a branch > main / (root) > Save. Availability for private repositories depends on GitHub plan; Pages visibility may be public even from a private source. Publish only intended public content.
-4. GitHub supplies a project URL, normally `https://<account>.github.io/archread/`. No custom domain configuration has been performed.
-
-### Run locally
+GitHub Actions builds the full edition on every push to main. Deployment is gated on the static navigation, question data, exam scoring and clock tests. The site uses static HTML/CSS/JS with no backend or accounts.
 
 ```sh
-python3 -m http.server 8000 --directory site
+python -m pip install -r tools/requirements.txt
+python tools/full.py
+python tools/check.py
+node tools/test-exam.cjs
+python -m http.server 8000 --directory site
 ```
 
-Open http://localhost:8000. Use localhost, not `file://`, for service-worker and offline testing. Reading links and basic HTML work when opened from disk as well, but browser storage behaviour varies.
+Use the generated site/ directory as the publishing root (including on Cloudflare Pages). The committed original edition is the base; tools/full.py generates the complete release including the community reading pages and exam data. Do not publish the base site without running the full build.
 
-### Edit the book
+## Contents
 
-The source content is in `content/`: 30 core readings, 30 applied readings, six cases, questions, mental models and reading cues. The pipe-separated text fields are editorial source files (do not insert an unescaped `|` inside a field). `tools/build.py` generates the static HTML, full-text index, manifest and service worker; it requires Python 3 and the standard library only. Design assets live in `site/assets/`. Rebuild after editing:
+- 30 core readings and 30 applied readings, with 30 additional technical field notes and illustrative pseudocode.
+- 6 original production-system cases, 6 independent fixture-based field labs, 12 mental models, 30 decision contrasts, 5 revision summaries, expanded bilingual glossary and a question-reading workshop.
+- 14 licensed source readings presented directly in the reader, with Vietnamese orientation and a source/version note.
+- 42 original Archread selectable questions plus 360 community practice items: 240 guided items and two reserved four-scenario, 60-question, 120-minute timed sets. Local timer, answer persistence, marked items, exact-match scoring and domain feedback. Practice scores are not official scaled scores.
 
-```sh
-python3 tools/build.py
-```
+## Sources and licenses
 
-An optional font setup script may download the public OFL web font into your own local project and rewrite its CSS URL before deployment. No font binaries are included in this archive. For offline-first typography, run `python3 tools/font_local.py` on a machine with Internet access before uploading the generated `site/` folder; the script updates the service worker's asset list. Otherwise, the versioned CDN and local fallback are used.
+Pinned community Markdown is in content/community. Saqif's seven volumes are CC BY 4.0, as declared in the upstream README; see SAQIF-ATTRIBUTION.md and source catalog. Utkarsh Agarwal and contributors' seven readings and six original practice sets are MIT; the full copyright and license notice is included in content/community/UTKARSH-LICENSE.txt and in the deployed site. The presentation and navigation are adapted; source English text and explanations remain attributable to the original authors. Upstream material is not independently reviewed in full and is not a full Vietnamese translation.
 
-## Scope
+Cevo Australia and dnacenta are sources for the original Archread explanations, not republished collections. No clear reuse license was identified. aderegil is CC BY-NC-ND 4.0: linked only, not adapted; Archread's six fixture-based exercises are original. No real or recalled exam items are used; upstream question provenance is declared by its author. The guide and product names are trademarks of their respective owners. No affiliation, endorsement or exam result guarantee.
 
-- 30 official blueprint objectives, mapped to Cevo's 30 note topics; 30 paired applied readings.
-- 6 original production-system case studies, 12 cross-domain questions (including select-two); 30 original topic questions and 30 short active-recall prompts.
-- 12 mental models, 35 reading cues, 185 glossary entries, 30 decision contrasts, five domain revision sections.
-- Original vector diagrams and local reading settings, bookmarks, continue reading, search and offline caching.
-- Official Exam Guide v1.1 November 2026, official technical documentation and community source links. Community sources are not official or guaranteed accurate.
-
-This is an initial study edition, not a complete professional editorial audit or an official exam. It does not contain the proposed two full mock exams. The external independent mock links on the Practice page are not endorsed or fully audited. No recalled exam content is used. See `site/sources.html` for source notes, licensing treatment and implementation-version cautions.
-
-The design uses no telemetry, trackers or third-party APIs. Preferences, reading position, bookmarks and quiz attempts are local only. The public font CDN is the only normal remote asset request; source links open externally only when selected.
+Preferences, bookmarks and quiz progress stay in local browser storage. Allo is configured via a public pinned CDN with system font fallback. Offline caching requires HTTPS or localhost. No telemetry or external account required.

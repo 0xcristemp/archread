@@ -15,8 +15,19 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Verify static edition
-        run: python3 tools/check.py
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install pinned Markdown renderer
+        run: python -m pip install -r tools/requirements.txt
+      - name: Build full static reading edition
+        run: python tools/full.py
+      - name: Validate every page and all 360 imported questions
+        run: |
+          python tools/check.py
+          node --check site/assets/reader.js
+          node --check site/assets/exam.js
+          node tools/test-exam.cjs
       - name: Configure Pages
         uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3

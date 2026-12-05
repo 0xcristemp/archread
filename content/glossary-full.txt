@@ -1,0 +1,143 @@
+access control|kiểm soát truy cập|1.4
+actionable feedback|phản hồi có thể áp dụng|3.5
+adversarial input|đầu vào đối kháng|1.5
+agent lifecycle|vòng đời agent|1.5
+allowlist|danh sách cho phép|2.3
+allocation|phân bổ|1.2
+anchor claim|khẳng định làm mốc|5.6
+annotation|chú thích|5.6
+applicable|áp dụng được|3.3
+approval boundary|ranh giới phê duyệt|1.4
+artifact|sản phẩm đầu ra|3.6
+atomic operation|thao tác nguyên tử|1.4
+audit trail|dấu vết kiểm toán|1.5
+authentication|xác thực danh tính|2.4
+authorization|xác định quyền thực thi|1.4
+availability|tính sẵn sàng|5.3
+backpressure|cơ chế điều tiết khi quá tải|4.5
+batch job|tác vụ xử lý theo lô|4.5
+behavioural guidance|hướng dẫn hành vi|1.4
+boundary case|trường hợp sát ranh giới|4.2
+branching|phân nhánh|1.6
+business constraint|ràng buộc nghiệp vụ|4.4
+call signature|chữ ký hàm|2.1
+candidate match|kết quả khớp ứng viên|5.2
+capability|năng lực hoặc quyền thao tác|2.3
+checkpoint|điểm kiểm tra|1.6
+claim-level evidence|bằng chứng gắn từng khẳng định|5.6
+classification|phân loại|4.2
+closed-book|không sử dụng tài liệu|english
+coherent|mạch lạc|1.2
+compensating action|hành động bù trừ|1.4
+compliance|tuân thủ|1.4
+concurrency|tính đồng thời|1.6
+configuration scope|phạm vi cấu hình|2.4
+confusion matrix|ma trận nhầm lẫn|2.1
+consistency|tính nhất quán|4.4
+consumer|thành phần sử dụng dữ liệu|2.5
+context isolation|cách ly ngữ cảnh|1.3
+contract|hợp đồng giao diện|4.6
+control flow|luồng điều khiển|1.1
+counterexample|phản ví dụ|4.1
+critical path|đường găng|1.6
+cross-cutting|xuyên nhiều thành phần|3.3
+data lineage|dòng nguồn gốc dữ liệu|5.6
+data type|kiểu dữ liệu|4.3
+deadline|hạn hoàn thành|4.5
+decision boundary|ranh giới quyết định|4.1
+decision-maker|người hoặc hệ thống ra quyết định|5.2
+default behavior|hành vi mặc định|2.3
+denylist|danh sách cấm|1.5
+deterministic|có tính xác định|1.4
+disambiguation|giải quyết sự mơ hồ|5.2
+dispatch|điều phối thực thi|1.2
+distractor|phương án nhiễu|english
+documentation|tài liệu kỹ thuật|3.1
+durable state|trạng thái lưu bền vững|5.4
+effectively|một cách hiệu quả|english
+eligibility|đủ điều kiện|1.4
+empirical|dựa trên thực nghiệm|5.5
+endpoint|điểm cuối API|1.4
+error budget|ngân sách lỗi|5.3
+evaluation set|tập đánh giá|4.2
+exception|ngoại lệ|5.2
+execution boundary|ranh giới thực thi|1.5
+exhaustive|bao quát toàn bộ|2.5
+explicitly requested|được yêu cầu rõ ràng|5.2
+extraction|trích xuất|4.3
+fabricate|bịa đặt|4.3
+fallback|phương án dự phòng|5.3
+failure classification|phân loại lỗi|2.2
+false negative|bỏ sót trường hợp dương tính|4.1
+field-level confidence|độ tin cậy theo từng trường|5.5
+fidelity|độ trung thực với nguồn|4.3
+fingerprint|dấu nhận dạng|3.6
+gate|cổng kiểm tra điều kiện|1.4
+granularity|mức độ chi tiết|1.2
+guardrail|rào kiểm soát|1.5
+happy path|luồng thành công thông thường|2.2
+headless|chạy không giao diện tương tác|3.6
+heuristic|quy tắc kinh nghiệm|5.2
+human-in-the-loop|người tham gia vòng quyết định|5.5
+immutable|bất biến|5.4
+inference|suy luận|5.6
+invariant|điều kiện phải luôn đúng|3.1
+investigation|điều tra|1.2
+irreversible|không thể đảo ngược|3.4
+least privilege|quyền tối thiểu|2.3
+line range|khoảng dòng|5.4
+local scope|phạm vi cục bộ|2.4
+lossy|có mất thông tin|5.1
+malformed|sai định dạng|4.4
+methodology|phương pháp nghiên cứu|5.6
+misrouting|điều phối nhầm|2.1
+mutation|thao tác thay đổi dữ liệu|2.3
+negative example|ví dụ âm hoặc phản ví dụ|4.2
+non-overlapping|không chồng lấn|1.2
+non-retryable|không thể khắc phục bằng thử lại|2.2
+obligation|nghĩa vụ|5.1
+out-of-distribution|ngoài phân phối dữ liệu|5.5
+partition|phân vùng|1.2
+payload|nội dung dữ liệu|2.2
+permission boundary|ranh giới quyền|1.4
+persistent manifest|bản kê lưu bền vững|5.4
+plausible|có vẻ hợp lý|5.2
+policy gap|khoảng trống chính sách|5.2
+precondition|điều kiện trước khi thực thi|1.4
+probabilistic|mang tính xác suất|1.4
+production workload|tác vụ vận hành thực tế|4.5
+proposed action|hành động được đề xuất|1.4
+rate limit|giới hạn tần suất|4.5
+reconcile|đối chiếu cho khớp|4.4
+recovery path|đường phục hồi|5.3
+re-export|xuất lại|2.5
+regression|lỗi tái phát hoặc suy giảm|3.5
+reproducible|có thể tái hiện|3.5
+resource discovery|khám phá tài nguyên|2.4
+response order|thứ tự phản hồi|4.5
+risk tolerance|mức chấp nhận rủi ro|5.5
+rollback|hoàn tác|3.4
+routing|định tuyến|1.2
+runtime|thời gian thực thi|2.5
+schema compliance|tuân thủ lược đồ|4.3
+select two|chọn đúng hai đáp án|english
+self-reported confidence|độ tự tin do mô hình tự báo|5.5
+semantic validation|kiểm tra ý nghĩa nghiệp vụ|4.4
+sequential execution|thực thi tuần tự|1.6
+source excerpt|trích đoạn nguồn|5.6
+source of truth|nguồn có thẩm quyền|5.6
+stateless|không lưu trạng thái|5.1
+structural validation|kiểm tra cấu trúc|4.4
+systematic error|lỗi mang tính hệ thống|5.5
+telemetry|dữ liệu giám sát vận hành|1.5
+throughput|thông lượng xử lý|4.5
+timeout|hết thời gian chờ|2.2
+tool invocation|lời gọi công cụ|1.1
+tool result|kết quả công cụ|1.1
+traceability|khả năng truy vết|5.6
+truncation|bị cắt ngắn|1.1
+untrusted input|đầu vào không đáng tin|1.5
+validation failure|lỗi kiểm tra hợp lệ|4.4
+verifiable claim|khẳng định có thể kiểm chứng|5.6
+version control|quản lý phiên bản|3.1
+workstream|luồng công việc|1.2

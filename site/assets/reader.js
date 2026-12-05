@@ -7,7 +7,7 @@ state.size=Math.max(16,Math.min(24,Number(state.size)||18));state.saved=Array.is
 const persist=()=>{try{localStorage.setItem(key,JSON.stringify(state))}catch(e){}};
 const activePage=document.body.dataset.page,kind=document.body.dataset.kind;
 const currentFile=location.pathname.split('/').pop()||'index.html';
-const validLocalUrl=x=>typeof x==='string'&&/^(learn-\d-\d|apply-\d-\d|case-\d)\.html$/.test(x);
+const validLocalUrl=x=>typeof x==='string'&&/^(learn-\d-\d|apply-\d-\d|case-\d|saqif-[1-7]|utkarsh-[1-7])\.html$/.test(x);
 const save=$('#save');
 function apply(){document.documentElement.dataset.theme=state.theme==='dark'?'dark':'light';document.documentElement.style.setProperty('--font-size',state.size+'px');$('#sizevalue').textContent=state.size;$('#light').classList.toggle('selected',state.theme!=='dark');$('#dark').classList.toggle('selected',state.theme==='dark');$('#aid').textContent=state.assisted?'Assisted':'English first';$('#aid').setAttribute('aria-pressed',String(state.assisted));if(save){const yes=state.saved.includes(currentFile);save.setAttribute('aria-pressed',String(yes));save.setAttribute('aria-label',yes?'Remove bookmark':'Bookmark reading');save.querySelector('.tooltext').textContent=yes?'Saved':'Save'}}
 function panel(btn,el,open){el.hidden=!open;btn.setAttribute('aria-expanded',String(open))}
